@@ -1,0 +1,6 @@
+{
+  "name": "مخطط ملاعب النقيب الذكي",
+  "description": "مخطط هندسي تفاعلي للملاعب ونظام تحرير متقدم (مستوحى من SDK) يحتوي على لوحة مشروع ومعاينة وتأثيرات GPU مع شريط تقدم للتصدير وإدارة الإضافات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
